@@ -1,0 +1,27 @@
+name: formula
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+env:
+  HOMEBREW_NO_AUTO_UPDATE: "1"
+
+jobs:
+  install:
+    name: brew install (Linux)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # Puts brew on PATH, and makes this checkout the tap, so a PR tests its own commit.
+      - uses: Homebrew/actions/setup-homebrew@main
+      - name: Install it as a user would
+        run: brew install odnudev/tap/odnu
+      - name: It runs
+        run: |
+          odnu --version
+          brew test odnudev/tap/odnu
