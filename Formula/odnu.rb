@@ -1,9 +1,9 @@
 class Odnu < Formula
   desc "Runtime for coding agents where every turn is a diff you can keep or undo"
   homepage "https://github.com/odnudev/odnu"
-  url "https://github.com/odnudev/odnu/releases/download/v0.14.0/odnu-linux-x86_64"
-  version "0.14.0"
-  sha256 "8c2cf30b004c8d793c67148f22c6b8aaf09cd334a356987bc62c1e5813283008"
+  url "https://github.com/odnudev/odnu/releases/download/v0.15.0/odnu-linux-x86_64"
+  version "0.15.0"
+  sha256 "7aa136715bf7ce6caf9183b118896015b95af499dd8606991a8d358b5dda6513"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on arch: :x86_64
