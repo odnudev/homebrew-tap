@@ -13,11 +13,16 @@ env:
 
 jobs:
   install:
-    name: brew install (Linux)
-    runs-on: ubuntu-latest
+    name: brew install (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
     steps:
       - uses: actions/checkout@v4
-      # Puts brew on PATH, and makes this checkout the tap, so a PR tests its own commit.
+      # Puts brew on PATH on Linux, and makes this checkout the tap, so a PR tests its own
+      # commit. On a Mac, brew is already there.
       - uses: Homebrew/actions/setup-homebrew@main
       - name: Install it as a user would
         run: brew install odnudev/tap/odnu
