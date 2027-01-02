@@ -1,22 +1,22 @@
 class Odnu < Formula
   desc "Runtime for coding agents where every turn is a diff you can keep or undo"
   homepage "https://github.com/odnudev/odnu"
-  version "0.33.1"
+  version "0.34.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/odnudev/odnu/releases/download/v0.33.1/odnu-macos-arm64"
-      sha256 "3c51874175b5ec9968131b481d8789bf8688606848edb3c4fec17d89ca61bf68"
+      url "https://github.com/odnudev/odnu/releases/download/v0.34.0/odnu-macos-arm64"
+      sha256 "9fe8283d61dc007a1df5d2641b916f9db63e48653a8bd03b9ce7758dd5baf034"
     else
-      url "https://github.com/odnudev/odnu/releases/download/v0.33.1/odnu-macos-x86_64"
-      sha256 "2edbd412e15aefda73d26ebeb077d9d6353a421cc178387814fca39d8e0fe315"
+      url "https://github.com/odnudev/odnu/releases/download/v0.34.0/odnu-macos-x86_64"
+      sha256 "8feda4f92ff9eb3333996934a61ffc924c81a77ba6b939653ae048aa5bf74251"
     end
   end
 
   on_linux do
-    url "https://github.com/odnudev/odnu/releases/download/v0.33.1/odnu-linux-x86_64"
-    sha256 "47f6af9648cc7e3e8852d653f2a4f793fa53371ad2a4691c775906e1e65c8eca"
+    url "https://github.com/odnudev/odnu/releases/download/v0.34.0/odnu-linux-x86_64"
+    sha256 "fde45aee94bf5ed3b09c3718dec73aa1a8538719f8a60b0a2c49fadc358590dc"
 
     depends_on arch: :x86_64
   end
